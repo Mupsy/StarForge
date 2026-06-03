@@ -1,15 +1,54 @@
+# Dependencies
+node_modules/
 
-
-# Environment variables
-.env*.local
-
-# Common ignores
-node_modules
-.next/
-.DS_Storerelease/
+# Build outputs
 dist/
 dist-electron/
-starforge.*.nupkg
+out/
+
+# Release binaries (use GitHub Releases instead)
+release/
+!release/.gitkeep
+
+# Package artifacts
+*.nupkg
 *.rpm
 *.deb
 *.AppImage
+*.dmg
+*.zip
+*.tar.gz
+*.exe
+*.msi
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp
+*.tmp
+*.temp
+.cache/
+
+# Keep these tracked (needed for Chocolatey + Copr publishing)
+!chocolatey/
+!chocolatey/**
+!copr/
+!copr/**
+!*.spec
+!build-linux.sh
+!.github/
+!.github/**

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>starforge</id>
+    <version>1.0.0</version>
+    <title>StarForge</title>
+    <authors>StarForge Team</authors>
+    <owners>StarForge Team</owners>
+    <projectUrl>https://github.com/starforge/starforge</projectUrl>
+    <iconUrl>https://raw.githubusercontent.com/starforge/starforge/main/public/icon.png</iconUrl>
+    <licenseUrl>https://github.com/starforge/starforge/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>StarForge - Application desktop pour astronomes amateurs.
+
+Fonctionnalites:
+- Carte du ciel interactive avec positions reelles des etoiles
+- Conditions meteo en temps reel (temperature, couverture nuageuse, seeing)
+- Calendrier des evenements astronomiques (eclipses, pluies de meteores, conjonctions)
+- Assistant IA pour repondre a vos questions d'astronomie
+- Notifications pour les evenements astronomiques importants
+- Mode sombre optimise pour l'observation nocturne
+    </description>
+    <summary>Application pour astronomes amateurs avec carte du ciel, meteo et assistant IA</summary>
+    <releaseNotes>
+Version 1.0.0:
+- Premiere version stable
+- Carte du ciel interactive Three.js
+- Integration meteo Open-Meteo
+- Evenements NASA NEO
+- Assistant IA
+- Notifications systeme
+    </releaseNotes>
+    <copyright>Copyright 2024 StarForge Team</copyright>
+    <tags>astronomy stars telescope weather sky map science education electron</tags>
+    <packageSourceUrl>https://github.com/starforge/starforge</packageSourceUrl>
+    <docsUrl>https://github.com/starforge/starforge#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/starforge/starforge/issues</bugTrackerUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

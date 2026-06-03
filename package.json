@@ -1,0 +1,108 @@
+{
+  "name": "starforge",
+  "version": "1.0.0",
+  "description": "StarForge - Application Electron pour astronomes amateurs",
+  "main": "dist-electron/main.js",
+  "author": {
+    "name": "StarForge Team",
+    "email": "benjibou02@gmail.com"
+  },
+  "homepage": "https://github.com/starforge/starforge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/starforge/starforge"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "electron:dev": "concurrently \"vite --mode electron\" \"wait-on http://localhost:5173 && electron .\"",
+    "electron:build": "vite build && electron-builder",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sentry/electron": "^4.24.0",
+    "@sentry/react": "^10.56.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.4.2",
+    "electron-store": "^8.2.0",
+    "lucide-react": "^0.460.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^6.28.0",
+    "tailwind-merge": "^3.3.1",
+    "three": "^0.184.0",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.0",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vite-plugin-electron": "^0.28.8",
+    "vite-plugin-electron-renderer": "^0.14.6",
+    "wait-on": "^8.0.0"
+  },
+  "build": {
+    "appId": "com.starforge.app",
+    "productName": "StarForge",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*"
+    ],
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "icon": "public/icon.icns"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "zip"
+      ],
+      "icon": "public/icon.ico"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb",
+        "rpm"
+      ],
+      "icon": "public/icons/",
+      "category": "Education;Science;Astronomy",
+      "synopsis": "Application pour astronomes amateurs",
+      "description": "StarForge est une application desktop pour les astronomes amateurs avec carte du ciel interactive, meteo en temps reel, calendrier astronomique",
+      "maintainer": "StarForge Team <contact@starforge.app>",
+      "desktop": {
+        "Name": "StarForge",
+        "Comment": "Application pour astronomes amateurs",
+        "Categories": "Education;Science;Astronomy;",
+        "Keywords": "astronomy;stars;telescope;weather;sky;map"
+      }
+    },
+    "rpm": {
+      "compression": "xz",
+      "fpm": ["--rpm-rpmbuild-define", "_build_id_links none"]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

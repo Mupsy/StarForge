@@ -6,4 +6,10 @@
 # Common ignores
 node_modules
 .next/
-.DS_Store
+.DS_Storerelease/
+dist/
+dist-electron/
+starforge.*.nupkg
+*.rpm
+*.deb
+*.AppImage
